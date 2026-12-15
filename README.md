@@ -33,13 +33,15 @@
 <h2 align="center">📫 Entre em contato comigo</h2>
 
 <div align="center">
-  <a href="guilhermemarcelo90@gmail.com">
+
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=guilhermemarcelo90@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
-  
+
   <a href="https://www.linkedin.com/in/guilherme-marcelo-paes-pereira-junior/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
+
 </div>
 
 <br>
